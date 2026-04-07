@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>きれいにつなぐ — Cleanup & Connect | 黒橋川コミュニティキャンペーン</title>
+  <meta name="description" content="近江八幡市の黒橋川をきれいにするコミュニティキャンペーン。清掃活動、ポイントシステム、地域パートナーとの連携。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- DEMO BANNER -->
+  <div class="demo-banner" role="alert">
+    <span>⚠ これはデモサイトです — This is a demo site. No real data is collected. 実際のデータは収集されません。</span>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="logo" aria-label="きれいにつなぐ ホーム">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M18 3C10 3 4 9 4 17c0 5 3 10 8 13l1-2c-4-2.5-7-7-7-11 0-7 5-12 12-12s12 5 12 12c0 4-2.5 8.5-7 11l1 2c5-3 8-8 8-13 0-8-6-14-14-14z" fill="currentColor" opacity="0.3"/>
+          <path d="M18 10c-4 0-7 3-7 7s3 7 7 7 7-3 7-7-3-7-7-7zm0 11c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4z" fill="currentColor"/>
+          <path d="M16 17.5c0-.8.7-1.5 1.5-1.5s1.5.7 1.5 1.5c0 2.5-1.5 6-1.5 6s-1.5-3.5-1.5-6z" fill="currentColor"/>
+          <path d="M6 8Q10 11 14 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+          <path d="M22 10Q26 11 30 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+        </svg>
+        <span class="logo-text">きれいにつなぐ</span>
+      </a>
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-list" role="list">
+          <li><a href="#about">私たちについて</a></li>
+          <li><a href="#events">イベント</a></li>
+          <li><a href="#points">ポイント</a></li>
+          <li><a href="#partners">パートナー</a></li>
+          <li><a href="#login" class="nav-cta">ログイン</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <img src="./assets/hero.jpg" alt="八幡堀の美しい風景" loading="eager">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-tag">Blue Ocean Initiative × Daifuku</p>
+        <h1>黒橋川を<br>きれいにつなぐ</h1>
+        <p class="hero-sub">近江八幡の川と人をつなぐコミュニティキャンペーン</p>
+        <div class="hero-actions">
+          <a href="#events" class="btn btn-primary">次のイベントを見る</a>
+          <a href="#points" class="btn btn-outline">ポイントについて</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPACT STATS -->
+    <section class="impact" id="about">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">活動の成果</p>
+          <h2>みんなの力で、川がきれいになっています</h2>
+          <p class="section-desc">北之庄沢を守る会は2000年から毎週日曜日に清掃活動を続けています。このキャンペーンは、その25年の活動をさらに広げるものです。</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-number" data-count="25">25</span>
+            <span class="stat-unit">年</span>
+            <span class="stat-label">継続的な清掃活動</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-count="1300">1,300+</span>
+            <span class="stat-unit">回</span>
+            <span class="stat-label">日曜清掃の実施</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">1.1–1.7</span>
+            <span class="stat-unit">mg/L</span>
+            <span class="stat-label">BOD値（水質改善済み）</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-count="4">4</span>
+            <span class="stat-unit">フェーズ</span>
+            <span class="stat-label">段階的キャンペーン</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="section-tag">プロジェクトについて</p>
+            <h2>川から海へ、<br>コミュニティから未来へ</h2>
+            <p>黒橋川は近江八幡駅付近から北之庄沢を通じて琵琶湖へ流れています。かつて滋賀県内でワースト3に入る汚染河川でしたが、地域の努力で水質は大幅に改善しました。</p>
+            <p>しかし、ポイ捨てや不法投棄は今も続いています。このキャンペーンでは、清掃活動とコミュニティの食事会を組み合わせた週末イベントを軸に、ポイントシステムとSNSマーケティングで持続的な行動変容を目指します。</p>
+            <p>Blue Ocean Initiativeの支援メンバーであるダイフクが、北之庄沢を守る会と提携して河川プラスチック回収を行っており、そのネットワークを活かしてキャンペーンを展開します。</p>
+          </div>
+          <div class="about-image">
+            <img src="./assets/canal-boat.jpg" alt="八幡堀での舟巡り" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="events" id="events">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">イベント</p>
+          <h2>4つのフェーズ、毎回の清掃と食事</h2>
+          <p class="section-desc">最初の月は毎週末にイベントを開催。2ヶ月目以降は隔週で開催し、4つのテーマを順番にローテーションします。すべてのイベントには清掃活動とコミュニティ食事会が含まれます。</p>
+        </div>
+        <div class="events-timeline">
+          <div class="event-card">
+            <div class="event-phase">Phase 1</div>
+            <h3>清掃・食事・始動</h3>
+            <p class="event-jp">清掃と交流ランチ</p>
+            <ul>
+              <li>黒橋川流域の大規模清掃</li>
+              <li>地元食材を使ったコミュニティ食事会</li>
+              <li>KRPポイントカードの配布・説明</li>
+              <li>SNSキャンペーン開始</li>
+            </ul>
+            <div class="event-points">参加で <strong>5ポイント</strong> 獲得</div>
+          </div>
+          <div class="event-card">
+            <div class="event-phase">Phase 2</div>
+            <h3>清掃・食事・流域ツアー</h3>
+            <p class="event-jp">教育ウォーキングツアー</p>
+            <ul>
+              <li>清掃活動（毎回実施）</li>
+              <li>黒橋川流域の無料ガイドツアー（60〜90分）</li>
+              <li>水質検査の体験デモンストレーション</li>
+              <li>北之庄沢の文化的景観を学ぶ</li>
+            </ul>
+            <div class="event-points">ツアー参加で追加 <strong>3ポイント</strong></div>
+          </div>
+          <div class="event-card">
+            <div class="event-phase">Phase 3</div>
+            <h3>清掃・食事・ビジネスパネル</h3>
+            <p class="event-jp">地域ビジネスパネルディスカッション</p>
+            <ul>
+              <li>清掃活動とコミュニティ食事会</li>
+              <li>KRP参加企業によるパネルディスカッション</li>
+              <li>ポイント交換の仕組みについてQ&A</li>
+              <li>「黒橋川パートナー」認定式</li>
+            </ul>
+            <div class="event-points">パネル参加で追加 <strong>3ポイント</strong></div>
+          </div>
+          <div class="event-card">
+            <div class="event-phase">Phase 4</div>
+            <h3>清掃・食事・長老の声</h3>
+            <p class="event-jp">世代間文化ストーリーテリング</p>
+            <ul>
+              <li>清掃活動とコミュニティ食事会</li>
+              <li>近江八幡の長老による文化・自然遺産の語り</li>
+              <li>語り部の伝統を活かした映像撮影</li>
+              <li>SNS「近江八幡の声」シリーズ制作</li>
+            </ul>
+            <div class="event-points">語り手・インタビュアーに <strong>15ポイント</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POINT SYSTEM -->
+    <section class="points" id="points">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">黒橋川リバーポイント（KRP）</p>
+          <h2>行動がポイントに、ポイントが地域の力に</h2>
+          <p class="section-desc">スタンプカードで簡単に参加。清掃、イベント参加、SNS投稿などでポイントを貯めて、地元のお店で使えます。</p>
+        </div>
+
+        <div class="points-grid">
+          <div class="points-earn">
+            <h3>ポイントの貯め方</h3>
+            <div class="point-action">
+              <span class="point-value">1</span>
+              <div>
+                <strong>川沿いのゴミ箱に正しく廃棄</strong>
+                <p>スタンプカードで記録</p>
+              </div>
+            </div>
+            <div class="point-action">
+              <span class="point-value">5</span>
+              <div>
+                <strong>清掃イベントに参加</strong>
+                <p>受付でチェックイン</p>
+              </div>
+            </div>
+            <div class="point-action">
+              <span class="point-value">2</span>
+              <div>
+                <strong>新しい参加者を連れてくる</strong>
+                <p>ボーナスポイント</p>
+              </div>
+            </div>
+            <div class="point-action">
+              <span class="point-value">3</span>
+              <div>
+                <strong>ツアー・パネルに参加</strong>
+                <p>受付でチェックイン</p>
+              </div>
+            </div>
+            <div class="point-action">
+              <span class="point-value">15</span>
+              <div>
+                <strong>長老インタビューに参加</strong>
+                <p>語り手・聞き手として</p>
+              </div>
+            </div>
+            <div class="point-action">
+              <span class="point-value">1</span>
+              <div>
+                <strong>SNSでキャンペーンをシェア</strong>
+                <p>#黒橋川をきれいに</p>
+              </div>
+            </div>
+          </div>
+          <div class="points-redeem">
+            <h3>ポイントの使い方</h3>
+            <div class="reward-tier">
+              <div class="reward-badge">5</div>
+              <div>
+                <strong>黒橋川サポーター</strong>
+                <p>ステッカーまたはエコバッグ</p>
+              </div>
+            </div>
+            <div class="reward-tier">
+              <div class="reward-badge">10</div>
+              <div>
+                <strong>地域ビジネス割引クーポン</strong>
+                <p>コンビニ・カフェ・舟巡り</p>
+              </div>
+            </div>
+            <div class="reward-tier">
+              <div class="reward-badge">20</div>
+              <div>
+                <strong>地元の野菜または葦の種</strong>
+                <p>月例エコマーケットで配布</p>
+              </div>
+            </div>
+            <div class="reward-tier">
+              <div class="reward-badge">30</div>
+              <div>
+                <strong>八幡堀舟巡りの優先予約</strong>
+                <p>無料体験ツアー</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOGIN / MY POINTS (DEMO) -->
+    <section class="login-section" id="login">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">マイポイント</p>
+          <h2>あなたのポイントを確認</h2>
+        </div>
+        <div class="login-card">
+          <div class="demo-notice">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <p><strong>デモモード:</strong> これはプロトタイプです。実際の登録やデータ保存は行われません。入力されたデータはどこにも送信・保存されません。</p>
+          </div>
+          <div class="login-form-area" id="loginForm">
+            <div class="form-group">
+              <label for="stampId">スタンプカード番号（デモ）</label>
+              <input type="text" id="stampId" placeholder="例: KRP-0001" disabled>
+            </div>
+            <button class="btn btn-primary btn-full" onclick="showDemoPoints()" type="button">デモで確認する</button>
+          </div>
+          <div class="demo-points-display" id="demoPoints" style="display:none;">
+            <div class="demo-profile">
+              <div class="demo-avatar">田</div>
+              <div>
+                <strong>田中さん（デモユーザー）</strong>
+                <p>黒橋川サポーター</p>
+              </div>
+            </div>
+            <div class="demo-stats">
+              <div class="demo-stat">
+                <span class="demo-stat-num">23</span>
+                <span>合計ポイント</span>
+              </div>
+              <div class="demo-stat">
+                <span class="demo-stat-num">4</span>
+                <span>イベント参加</span>
+              </div>
+              <div class="demo-stat">
+                <span class="demo-stat-num">2</span>
+                <span>報酬交換済</span>
+              </div>
+            </div>
+            <div class="demo-history">
+              <h4>最近の活動</h4>
+              <div class="history-item">
+                <span class="history-date">4/5</span>
+                <span>Phase 1 清掃イベント参加</span>
+                <span class="history-points">+5</span>
+              </div>
+              <div class="history-item">
+                <span class="history-date">4/5</span>
+                <span>新しい参加者を連れてきた</span>
+                <span class="history-points">+2</span>
+              </div>
+              <div class="history-item">
+                <span class="history-date">4/12</span>
+                <span>Phase 2 ツアー参加</span>
+                <span class="history-points">+8</span>
+              </div>
+              <div class="history-item">
+                <span class="history-date">4/12</span>
+                <span>SNSシェア</span>
+                <span class="history-points">+1</span>
+              </div>
+              <div class="history-item">
+                <span class="history-date">4/19</span>
+                <span>川沿いゴミ箱利用 ×3</span>
+                <span class="history-points">+3</span>
+              </div>
+              <div class="history-item">
+                <span class="history-date">4/19</span>
+                <span>Phase 3 パネル参加</span>
+                <span class="history-points">+8</span>
+              </div>
+              <div class="history-item reward">
+                <span class="history-date">4/20</span>
+                <span>報酬交換: サポーターステッカー</span>
+                <span class="history-points">-5</span>
+              </div>
+              <div class="history-item reward">
+                <span class="history-date">4/20</span>
+                <span>報酬交換: 地域割引クーポン</span>
+                <span class="history-points">-10</span>
+              </div>
+            </div>
+            <button class="btn btn-outline btn-full" onclick="hideDemoPoints()" type="button">戻る</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTNERS -->
+    <section class="partners" id="partners">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">パートナー</p>
+          <h2>黒橋川パートナー</h2>
+          <p class="section-desc">KRPポイントが使える参加企業・団体。パートナーにはウィンドウステッカーが掲示されています。</p>
+        </div>
+        <div class="partners-grid">
+          <div class="partner-card">
+            <div class="partner-icon">🏢</div>
+            <h4>ダイフク</h4>
+            <p>マテリアルハンドリングの技術で河川プラスチック回収を支援</p>
+            <span class="partner-tag">メインパートナー</span>
+          </div>
+          <div class="partner-card">
+            <div class="partner-icon">🍰</div>
+            <h4>たねや / ラ コリーナ</h4>
+            <p>毎月の清掃活動に参加。地元食材を活かした菓子づくり</p>
+            <span class="partner-tag">清掃パートナー</span>
+          </div>
+          <div class="partner-card">
+            <div class="partner-icon">🚣</div>
+            <h4>八幡堀舟巡り</h4>
+            <p>30ポイントで無料舟巡り体験。きれいな水路は観光の命</p>
+            <span class="partner-tag">報酬パートナー</span>
+          </div>
+          <div class="partner-card">
+            <div class="partner-icon">🌊</div>
+            <h4>Blue Ocean Initiative</h4>
+            <p>河川から海洋へのプラスチック流出防止を推進する全国プラットフォーム</p>
+            <span class="partner-tag">プロジェクト支援</span>
+          </div>
+          <div class="partner-card">
+            <div class="partner-icon">🏘️</div>
+            <h4>北之庄沢を守る会</h4>
+            <p>2000年設立。毎週日曜の舟清掃を25年間継続</p>
+            <span class="partner-tag">地域団体</span>
+          </div>
+          <div class="partner-card">
+            <div class="partner-icon">🏫</div>
+            <h4>金田学区まちづくり協議会</h4>
+            <p>隔月の河川清掃、水質調査、魚観察イベントを実施</p>
+            <span class="partner-tag">地域団体</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL / HASHTAGS -->
+    <section class="social-section">
+      <div class="container">
+        <div class="social-content">
+          <h2>#黒橋川をきれいに</h2>
+          <p>あなたの清掃活動やきれいな近江八幡の写真をSNSでシェアしてください。投稿で1ポイント獲得できます。</p>
+          <div class="hashtags">
+            <span class="hashtag">#黒橋川をきれいに</span>
+            <span class="hashtag">#私の自慢の近江八幡</span>
+            <span class="hashtag">#CleanKurohashi</span>
+            <span class="hashtag">#MyProudOmihachiman</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <p class="footer-logo">きれいにつなぐ</p>
+          <p>Blue Ocean Initiative × Daifuku Co., Ltd.</p>
+          <p class="footer-small">近江八幡市 黒橋川コミュニティキャンペーン</p>
+        </div>
+        <div class="footer-links">
+          <h4>ページ</h4>
+          <ul role="list">
+            <li><a href="#about">私たちについて</a></li>
+            <li><a href="#events">イベント</a></li>
+            <li><a href="#points">ポイント</a></li>
+            <li><a href="#partners">パートナー</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>関連リンク</h4>
+          <ul role="list">
+            <li><a href="https://blueocean-initiative.or.jp/" target="_blank" rel="noopener noreferrer">Blue Ocean Initiative</a></li>
+            <li><a href="https://www.daifuku.com/" target="_blank" rel="noopener noreferrer">ダイフク</a></li>
+            <li><a href="https://www.omi8.com/" target="_blank" rel="noopener noreferrer">近江八幡観光</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>⚠ デモサイト — 実際のサービスではありません。データは保存されません。</p>
+        <p>© 2026 きれいにつなぐ Campaign. Amelie Badhen, Gabriel Emerick, Veerle Koops.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const navToggle = document.querySelector('.nav-toggle');
+    const navList = document.querySelector('.nav-list');
+    navToggle.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', !expanded);
+      navList.classList.toggle('active');
+    });
+    // Close nav on link click
+    document.querySelectorAll('.nav-list a').forEach(a => {
+      a.addEventListener('click', () => {
+        navToggle.setAttribute('aria-expanded', 'false');
+        navList.classList.remove('active');
+      });
+    });
+
+    // Demo points
+    function showDemoPoints() {
+      document.getElementById('loginForm').style.display = 'none';
+      document.getElementById('demoPoints').style.display = 'block';
+    }
+    function hideDemoPoints() {
+      document.getElementById('loginForm').style.display = 'block';
+      document.getElementById('demoPoints').style.display = 'none';
+    }
+
+    // Smooth scroll header hide
+    let lastScroll = 0;
+    const header = document.querySelector('.site-header');
+    window.addEventListener('scroll', () => {
+      const curr = window.scrollY;
+      if (curr > 100) {
+        header.classList.add('scrolled');
+        if (curr > lastScroll && curr > 300) {
+          header.classList.add('hidden');
+        } else {
+          header.classList.remove('hidden');
+        }
+      } else {
+        header.classList.remove('scrolled');
+        header.classList.remove('hidden');
+      }
+      lastScroll = curr;
+    });
+
+    // Intersection observer for fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.stat-card, .event-card, .partner-card, .point-action, .reward-tier').forEach(el => {
+      el.classList.add('fade-in');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
